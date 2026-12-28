@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: lighter;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #17181d;
+}
+.bulb_container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+h3{
+    font-size: 3rem;
+    color: white;
+}
+#bulb-img{
+    height: 50vh;
+    width: 50vh;
+    object-fit: cover;
+}
+#bulb-img1{
+    display: none;
+    height: 50vh;
+    width: 50vh;
+    object-fit: cover;
+}
+#status{
+    font-size: 1.5rem;
+    color: white;
+}
+#btn{
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border-radius: 7px;
+    border: none;
+    background-color: #218442;
+    color: white;
+}
